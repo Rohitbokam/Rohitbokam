@@ -2,7 +2,7 @@
 
 I’m a software developer building Android apps with Kotlin and Jetpack Compose, and web apps and APIs with React and Python/FastAPI. I’m open to Android, full-stack, and backend software engineering roles.
 
-## Selected projects
+## Projects
 
 - **[Shortcuts](https://github.com/Rohitbokam/Shortcuts)**: An Android app for building multi-step automations. I built a visual workflow editor and on-device execution for triggers such as schedules, battery events, and location changes.
 - **[EventPass](https://github.com/Rohitbokam/EventPass)**: An Android event check-in app. It imports guest lists, generates single-use passes, and lets organizers verify admission with a camera scanner.
